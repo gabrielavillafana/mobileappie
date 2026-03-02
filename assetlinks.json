@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.base44.ambev_connect_hub.twa",
+        "sha256_cert_fingerprints": ["A3:CB:AB:51:73:2B:DF:F6:1C:97:A6:EA:E7:F4:DF:C2:87:2D:CE:1A:DD:81:0A:4E:94:0B:9E:82:3B:9B:55:69"]
+      }
+    }]
